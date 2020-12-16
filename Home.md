@@ -4,6 +4,6 @@ SplitTheBill is the open-source application that is designed to process combined
 The application is available as Matlab code (requires Matlab license) or as a standalone application compiled for Microsoft Windows.
 
 * How to install Matlab application ([click to see details](https://github.com/Ajaxels/OpenIris-SplitTheBill/wiki/How-to-install-Matlab-application))
-* How to install standalone application for Windows
+* How to install standalone application for Windows ([click to see details](https://github.com/Ajaxels/OpenIris-SplitTheBill/wiki/How-to-install-standalone-application-for-Windows))
 * How to use
 
