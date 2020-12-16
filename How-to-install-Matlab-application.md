@@ -9,6 +9,6 @@
 
 ![Fig.2](https://github.com/Ajaxels/OpenIris-SplitTheBill/blob/master/Resources/InstallMatlab_2.png)
 
-[https://github.com/Ajaxels/OpenIris-SplitTheBill/wiki](https://github.com/Ajaxels/OpenIris-SplitTheBill/wiki)
+[<< back to the main Wiki page >>](https://github.com/Ajaxels/OpenIris-SplitTheBill/wiki)
 
 
