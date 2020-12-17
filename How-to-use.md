@@ -1,5 +1,6 @@
 
 * Select Excel file containing combined charges exported from OpenIris. Upon loading the first row of data is displayed in a table below.
+
 ![Fig.1](https://github.com/Ajaxels/OpenIris-SplitTheBill/blob/master/Resources/HowToUse01.png)
 
 * Define positions of the starting cell of the header row and the data table (upper-left cell) in the generated Excel file
