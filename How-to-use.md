@@ -15,9 +15,11 @@
 >2. **Split bills by field**, a name of the field to be used to split the charges. Unique values within this field are extracted and for each of these values a new invoice file is generated. The recommended setting is to use the **RequestID** field. Upon an update of this parameter a corresponding value is extracted from the 1st data row of the table and displayed on the righthand side from this dropdown menu (_13059_ in the figure below)
 >3. **Sort bills by field**, a name of the field to be used for internal sorting of charges. The recommended value is **BookingStart** field
 >4. **Generate summary file**, when checked an additional Excel file with summary for all charges is generated
+
 >![Fig.4](https://github.com/Ajaxels/OpenIris-SplitTheBill/blob/master/Resources/HowToUse04.png)
 
 * Provide names for provider and responsible person. These information will be included into a header of each generated invoice
+
 ![Fig.5](https://github.com/Ajaxels/OpenIris-SplitTheBill/blob/master/Resources/HowToUse05.png)
 
 * In our workflows we would like to move collaboration projects into a separate directory. This done by adding **[C]** text tag into a title of each collaboration project. When the **Detect collaborations** checkbox is checked, the application looks for the **Collaboration marker** text in titles and when it is found, moves the generated invoice into _Collaborations_ subfolder
