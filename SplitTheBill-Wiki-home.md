@@ -5,4 +5,4 @@ The application is available as Matlab code (requires Matlab license) or as a st
 
 * How to install Matlab application ([click to see details](https://github.com/Ajaxels/OpenIris-SplitTheBill/wiki/How-to-install-Matlab-application))
 * How to install standalone application for Windows ([click to see details](https://github.com/Ajaxels/OpenIris-SplitTheBill/wiki/How-to-install-standalone-application-for-Windows))
-* How to use
+* How to use ([click to see details](https://github.com/Ajaxels/OpenIris-SplitTheBill/wiki/How-to-use))
