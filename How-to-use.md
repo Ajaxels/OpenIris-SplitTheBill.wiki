@@ -22,7 +22,7 @@
 
 ![Fig.5](https://github.com/Ajaxels/OpenIris-SplitTheBill/blob/master/Resources/HowToUse05.png)
 
-* In our workflows we would like to move collaboration projects into a separate directory. This done by adding **[C]** text tag into a title of each collaboration project. When the **Detect collaborations** checkbox is checked, the application looks for the **Collaboration marker** text in titles and when it is found, moves the generated invoice into _Collaborations_ subfolder
+* In our workflows we would like to move collaboration projects into a separate directory. This done by adding **[C]** text tag into a title of each collaboration project. When the **Detect collaborations** checkbox is checked, the application looks for the **Collaboration marker** text in titles and when it is found, moves the generated invoice into _Collaborations_ subfolder. The similar logic works for the external projects marked with **External marker** text
 
 ![Fig.6](https://github.com/Ajaxels/OpenIris-SplitTheBill/blob/master/Resources/HowToUse06.png)
 
